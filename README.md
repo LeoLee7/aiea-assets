@@ -2,7 +2,7 @@
 
 https://leolee7.github.io/aiea-assets/
 
-214 selected assets, organized by use. Download PNG or SVG individually or by category.
+222 selected assets, organized by use. Download PNG or SVG individually or by category.
 
 ## Folders
 
@@ -25,4 +25,4 @@ The retained original poster PNG is included. Its SVG and PPTX downloads are edi
 
 ## PowerPoint templates
 
-All poster entries include a PPTX download. The 15 unique poster designs in four sizes each contain an editable layout and a blank background. Decorative shapes, text boxes, figure frames, and the logo are separate editable objects. Original poster entries link to reconstructed layouts. Download the complete set from downloads/poster-pptx-templates.zip.
+All poster entries include a PPTX download. The 23 unique poster designs in four sizes each contain an editable layout and a blank background. Decorative shapes, text boxes, figure frames, and the logo are separate editable objects. Original poster entries link to reconstructed layouts. Download the complete set from downloads/poster-pptx-templates.zip.

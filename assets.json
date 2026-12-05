@@ -3162,5 +3162,261 @@
         "path": "templates/conclusion-space-36x48.pptx"
       }
     ]
+  },
+  {
+    "id": "visual-abstract",
+    "title": "Visual abstract",
+    "category": "posters",
+    "categoryLabel": "Posters",
+    "collection": "Posters",
+    "archived": false,
+    "svg": "assets/posters/visual-abstract.svg",
+    "png": "assets/posters/visual-abstract.png",
+    "preview": "previews/posters/visual-abstract.png",
+    "width": 1500,
+    "height": 1000,
+    "pptx": "templates/visual-abstract.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/visual-abstract.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/visual-abstract-a1.pptx"
+      },
+      {
+        "label": "36 \u00d7 24 in",
+        "path": "templates/visual-abstract-24x36.pptx"
+      },
+      {
+        "label": "48 \u00d7 36 in",
+        "path": "templates/visual-abstract-36x48.pptx"
+      }
+    ]
+  },
+  {
+    "id": "paired-comparison",
+    "title": "Paired comparison",
+    "category": "posters",
+    "categoryLabel": "Posters",
+    "collection": "Posters",
+    "archived": false,
+    "svg": "assets/posters/paired-comparison.svg",
+    "png": "assets/posters/paired-comparison.png",
+    "preview": "previews/posters/paired-comparison.png",
+    "width": 1500,
+    "height": 1000,
+    "pptx": "templates/paired-comparison.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/paired-comparison.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/paired-comparison-a1.pptx"
+      },
+      {
+        "label": "36 \u00d7 24 in",
+        "path": "templates/paired-comparison-24x36.pptx"
+      },
+      {
+        "label": "48 \u00d7 36 in",
+        "path": "templates/paired-comparison-36x48.pptx"
+      }
+    ]
+  },
+  {
+    "id": "method-sequence",
+    "title": "Method sequence",
+    "category": "posters",
+    "categoryLabel": "Posters",
+    "collection": "Posters",
+    "archived": false,
+    "svg": "assets/posters/method-sequence.svg",
+    "png": "assets/posters/method-sequence.png",
+    "preview": "previews/posters/method-sequence.png",
+    "width": 1500,
+    "height": 1000,
+    "pptx": "templates/method-sequence.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/method-sequence.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/method-sequence-a1.pptx"
+      },
+      {
+        "label": "36 \u00d7 24 in",
+        "path": "templates/method-sequence-24x36.pptx"
+      },
+      {
+        "label": "48 \u00d7 36 in",
+        "path": "templates/method-sequence-36x48.pptx"
+      }
+    ]
+  },
+  {
+    "id": "case-gallery",
+    "title": "Case gallery",
+    "category": "posters",
+    "categoryLabel": "Posters",
+    "collection": "Posters",
+    "archived": false,
+    "svg": "assets/posters/case-gallery.svg",
+    "png": "assets/posters/case-gallery.png",
+    "preview": "previews/posters/case-gallery.png",
+    "width": 1500,
+    "height": 1000,
+    "pptx": "templates/case-gallery.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/case-gallery.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/case-gallery-a1.pptx"
+      },
+      {
+        "label": "36 \u00d7 24 in",
+        "path": "templates/case-gallery-24x36.pptx"
+      },
+      {
+        "label": "48 \u00d7 36 in",
+        "path": "templates/case-gallery-36x48.pptx"
+      }
+    ]
+  },
+  {
+    "id": "result-spotlight",
+    "title": "Result spotlight",
+    "category": "posters",
+    "categoryLabel": "Posters",
+    "collection": "Posters",
+    "archived": false,
+    "svg": "assets/posters/result-spotlight.svg",
+    "png": "assets/posters/result-spotlight.png",
+    "preview": "previews/posters/result-spotlight.png",
+    "width": 1000,
+    "height": 1414,
+    "pptx": "templates/result-spotlight.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/result-spotlight.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/result-spotlight-a1.pptx"
+      },
+      {
+        "label": "24 \u00d7 36 in",
+        "path": "templates/result-spotlight-24x36.pptx"
+      },
+      {
+        "label": "36 \u00d7 48 in",
+        "path": "templates/result-spotlight-36x48.pptx"
+      }
+    ]
+  },
+  {
+    "id": "research-columns",
+    "title": "Research columns",
+    "category": "posters",
+    "categoryLabel": "Posters",
+    "collection": "Posters",
+    "archived": false,
+    "svg": "assets/posters/research-columns.svg",
+    "png": "assets/posters/research-columns.png",
+    "preview": "previews/posters/research-columns.png",
+    "width": 1000,
+    "height": 1414,
+    "pptx": "templates/research-columns.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/research-columns.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/research-columns-a1.pptx"
+      },
+      {
+        "label": "24 \u00d7 36 in",
+        "path": "templates/research-columns-24x36.pptx"
+      },
+      {
+        "label": "36 \u00d7 48 in",
+        "path": "templates/research-columns-36x48.pptx"
+      }
+    ]
+  },
+  {
+    "id": "study-findings",
+    "title": "Study findings",
+    "category": "posters",
+    "categoryLabel": "Posters",
+    "collection": "Posters",
+    "archived": false,
+    "svg": "assets/posters/study-findings.svg",
+    "png": "assets/posters/study-findings.png",
+    "preview": "previews/posters/study-findings.png",
+    "width": 1000,
+    "height": 1414,
+    "pptx": "templates/study-findings.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/study-findings.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/study-findings-a1.pptx"
+      },
+      {
+        "label": "24 \u00d7 36 in",
+        "path": "templates/study-findings-24x36.pptx"
+      },
+      {
+        "label": "36 \u00d7 48 in",
+        "path": "templates/study-findings-36x48.pptx"
+      }
+    ]
+  },
+  {
+    "id": "quiet-synthesis",
+    "title": "Quiet synthesis",
+    "category": "posters",
+    "categoryLabel": "Posters",
+    "collection": "Posters",
+    "archived": false,
+    "svg": "assets/posters/quiet-synthesis.svg",
+    "png": "assets/posters/quiet-synthesis.png",
+    "preview": "previews/posters/quiet-synthesis.png",
+    "width": 1000,
+    "height": 1414,
+    "pptx": "templates/quiet-synthesis.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/quiet-synthesis.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/quiet-synthesis-a1.pptx"
+      },
+      {
+        "label": "24 \u00d7 36 in",
+        "path": "templates/quiet-synthesis-24x36.pptx"
+      },
+      {
+        "label": "36 \u00d7 48 in",
+        "path": "templates/quiet-synthesis-36x48.pptx"
+      }
+    ]
   }
 ]
