@@ -9,6 +9,7 @@ https://leolee7.github.io/aiea-assets/
 - posters
 - characters
 - scenes
+- holidays
 - nature
 - backgrounds
 - frames
@@ -20,4 +21,8 @@ The assets folder contains PNG and SVG files. Previews are in previews, and cate
 
 Some SVGs use traced color paths. Some layouts include editable text and depend on installed fonts. The collection includes AI-assisted illustrations and vector reconstructions. Third-party marks belong to their respective owners.
 
-The three original poster PNGs are included. Their SVG remake downloads are editable reconstructions.
+The retained original poster PNG is included. Its SVG and PPTX downloads are editable reconstructions.
+
+## PowerPoint templates
+
+All poster entries include a PPTX download. The 15 unique poster designs in four sizes each contain an editable layout and a blank background. Decorative shapes, text boxes, figure frames, and the logo are separate editable objects. Original poster entries link to reconstructed layouts. Download the complete set from downloads/poster-pptx-templates.zip.

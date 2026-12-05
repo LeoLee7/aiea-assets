@@ -27,6 +27,13 @@ function openPreview(asset) {
     link.download = asset[format].split('/').pop();
   }
   document.querySelector('#detail-svg').textContent = `Download ${asset.svgLabel || 'SVG'}`;
+  const pptxLink = document.querySelector('#detail-pptx');
+  pptxLink.hidden = !asset.pptx;
+  if (asset.pptx) { pptxLink.href = asset.pptx; pptxLink.download = asset.pptx.split('/').pop(); }
+  const sizes = document.querySelector('#detail-sizes');
+  sizes.replaceChildren();
+  for (const size of asset.pptxSizes || []) sizes.append(downloadLink(size.label, size.path));
+  sizes.hidden = !asset.pptxSizes;
   dialog.showModal();
 }
 for (const asset of items) {
@@ -54,6 +61,7 @@ for (const asset of items) {
   const downloads = document.createElement('div');
   downloads.className = 'downloads';
   downloads.append(downloadLink('PNG', asset.png), downloadLink(asset.svgLabel || 'SVG', asset.svg));
+  if (asset.pptx) downloads.append(downloadLink('PPTX', asset.pptx));
   info.append(titleBlock, downloads);
   card.append(button, info);
   grid.append(card);
@@ -69,6 +77,7 @@ function render() {
     cards.get(asset.id).hidden = !visible;
     count += Number(visible);
   }
+  document.querySelector('#template-download').hidden = category !== 'posters';
   document.querySelector('#results').textContent = `${count} ${count === 1 ? 'asset' : 'assets'}`;
   document.querySelector('#empty').hidden = count > 0;
   document.querySelector('#category-download').href = `downloads/${category === 'all' ? 'all-assets' : category}.zip`;

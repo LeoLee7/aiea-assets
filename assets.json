@@ -114,7 +114,26 @@
     "svg": "assets/posters/landscape-footer-background-b322f59d.svg",
     "preview": "previews/posters/landscape-footer-background-b322f59d.png",
     "width": 1500,
-    "height": 1000
+    "height": 1000,
+    "pptx": "templates/landscape-footer.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/landscape-footer.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/landscape-footer-a1.pptx"
+      },
+      {
+        "label": "36 \u00d7 24 in",
+        "path": "templates/landscape-footer-24x36.pptx"
+      },
+      {
+        "label": "48 \u00d7 36 in",
+        "path": "templates/landscape-footer-36x48.pptx"
+      }
+    ]
   },
   {
     "id": "landscape-footer-e94b2deb",
@@ -127,7 +146,26 @@
     "svg": "assets/posters/landscape-footer-e94b2deb.svg",
     "preview": "previews/posters/landscape-footer-e94b2deb.png",
     "width": 1500,
-    "height": 1000
+    "height": 1000,
+    "pptx": "templates/landscape-footer.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/landscape-footer.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/landscape-footer-a1.pptx"
+      },
+      {
+        "label": "36 \u00d7 24 in",
+        "path": "templates/landscape-footer-24x36.pptx"
+      },
+      {
+        "label": "48 \u00d7 36 in",
+        "path": "templates/landscape-footer-36x48.pptx"
+      }
+    ]
   },
   {
     "id": "landscape-header-background-fd90fde4",
@@ -140,7 +178,26 @@
     "svg": "assets/posters/landscape-header-background-fd90fde4.svg",
     "preview": "previews/posters/landscape-header-background-fd90fde4.png",
     "width": 1500,
-    "height": 1000
+    "height": 1000,
+    "pptx": "templates/landscape-header.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/landscape-header.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/landscape-header-a1.pptx"
+      },
+      {
+        "label": "36 \u00d7 24 in",
+        "path": "templates/landscape-header-24x36.pptx"
+      },
+      {
+        "label": "48 \u00d7 36 in",
+        "path": "templates/landscape-header-36x48.pptx"
+      }
+    ]
   },
   {
     "id": "landscape-header-9030cfe0",
@@ -153,33 +210,26 @@
     "svg": "assets/posters/landscape-header-9030cfe0.svg",
     "preview": "previews/posters/landscape-header-9030cfe0.png",
     "width": 1500,
-    "height": 1000
-  },
-  {
-    "id": "landscape-side-background-058641da",
-    "title": "Landscape side background",
-    "category": "posters",
-    "categoryLabel": "Posters",
-    "collection": "Posters",
-    "archived": false,
-    "png": "assets/posters/landscape-side-background-058641da.png",
-    "svg": "assets/posters/landscape-side-background-058641da.svg",
-    "preview": "previews/posters/landscape-side-background-058641da.png",
-    "width": 1500,
-    "height": 1000
-  },
-  {
-    "id": "landscape-side-da8f613f",
-    "title": "Landscape side",
-    "category": "posters",
-    "categoryLabel": "Posters",
-    "collection": "Posters",
-    "archived": false,
-    "png": "assets/posters/landscape-side-da8f613f.png",
-    "svg": "assets/posters/landscape-side-da8f613f.svg",
-    "preview": "previews/posters/landscape-side-da8f613f.png",
-    "width": 1500,
-    "height": 1000
+    "height": 1000,
+    "pptx": "templates/landscape-header.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/landscape-header.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/landscape-header-a1.pptx"
+      },
+      {
+        "label": "36 \u00d7 24 in",
+        "path": "templates/landscape-header-24x36.pptx"
+      },
+      {
+        "label": "48 \u00d7 36 in",
+        "path": "templates/landscape-header-36x48.pptx"
+      }
+    ]
   },
   {
     "id": "portrait-footer-background-7a54fde0",
@@ -192,7 +242,26 @@
     "svg": "assets/posters/portrait-footer-background-7a54fde0.svg",
     "preview": "previews/posters/portrait-footer-background-7a54fde0.png",
     "width": 1000,
-    "height": 1414
+    "height": 1414,
+    "pptx": "templates/portrait-footer.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/portrait-footer.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/portrait-footer-a1.pptx"
+      },
+      {
+        "label": "24 \u00d7 36 in",
+        "path": "templates/portrait-footer-24x36.pptx"
+      },
+      {
+        "label": "36 \u00d7 48 in",
+        "path": "templates/portrait-footer-36x48.pptx"
+      }
+    ]
   },
   {
     "id": "portrait-footer-a18dcf53",
@@ -205,7 +274,26 @@
     "svg": "assets/posters/portrait-footer-a18dcf53.svg",
     "preview": "previews/posters/portrait-footer-a18dcf53.png",
     "width": 1000,
-    "height": 1414
+    "height": 1414,
+    "pptx": "templates/portrait-footer.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/portrait-footer.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/portrait-footer-a1.pptx"
+      },
+      {
+        "label": "24 \u00d7 36 in",
+        "path": "templates/portrait-footer-24x36.pptx"
+      },
+      {
+        "label": "36 \u00d7 48 in",
+        "path": "templates/portrait-footer-36x48.pptx"
+      }
+    ]
   },
   {
     "id": "portrait-header-background-cd1e4e87",
@@ -218,7 +306,26 @@
     "svg": "assets/posters/portrait-header-background-cd1e4e87.svg",
     "preview": "previews/posters/portrait-header-background-cd1e4e87.png",
     "width": 1000,
-    "height": 1414
+    "height": 1414,
+    "pptx": "templates/portrait-header.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/portrait-header.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/portrait-header-a1.pptx"
+      },
+      {
+        "label": "24 \u00d7 36 in",
+        "path": "templates/portrait-header-24x36.pptx"
+      },
+      {
+        "label": "36 \u00d7 48 in",
+        "path": "templates/portrait-header-36x48.pptx"
+      }
+    ]
   },
   {
     "id": "portrait-header-footer-371b1f8d",
@@ -231,7 +338,26 @@
     "svg": "assets/posters/portrait-header-footer-371b1f8d.svg",
     "preview": "previews/posters/portrait-header-footer-371b1f8d.png",
     "width": 1000,
-    "height": 1414
+    "height": 1414,
+    "pptx": "templates/portrait-header-footer.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/portrait-header-footer.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/portrait-header-footer-a1.pptx"
+      },
+      {
+        "label": "24 \u00d7 36 in",
+        "path": "templates/portrait-header-footer-24x36.pptx"
+      },
+      {
+        "label": "36 \u00d7 48 in",
+        "path": "templates/portrait-header-footer-36x48.pptx"
+      }
+    ]
   },
   {
     "id": "portrait-header-368b7d19",
@@ -244,33 +370,26 @@
     "svg": "assets/posters/portrait-header-368b7d19.svg",
     "preview": "previews/posters/portrait-header-368b7d19.png",
     "width": 1000,
-    "height": 1414
-  },
-  {
-    "id": "portrait-side-background-4ad6d138",
-    "title": "Portrait side background",
-    "category": "posters",
-    "categoryLabel": "Posters",
-    "collection": "Posters",
-    "archived": false,
-    "png": "assets/posters/portrait-side-background-4ad6d138.png",
-    "svg": "assets/posters/portrait-side-background-4ad6d138.svg",
-    "preview": "previews/posters/portrait-side-background-4ad6d138.png",
-    "width": 1000,
-    "height": 1414
-  },
-  {
-    "id": "portrait-side-f4d6b7fb",
-    "title": "Portrait side",
-    "category": "posters",
-    "categoryLabel": "Posters",
-    "collection": "Posters",
-    "archived": false,
-    "png": "assets/posters/portrait-side-f4d6b7fb.png",
-    "svg": "assets/posters/portrait-side-f4d6b7fb.svg",
-    "preview": "previews/posters/portrait-side-f4d6b7fb.png",
-    "width": 1000,
-    "height": 1414
+    "height": 1414,
+    "pptx": "templates/portrait-header.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/portrait-header.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/portrait-header-a1.pptx"
+      },
+      {
+        "label": "24 \u00d7 36 in",
+        "path": "templates/portrait-header-24x36.pptx"
+      },
+      {
+        "label": "36 \u00d7 48 in",
+        "path": "templates/portrait-header-36x48.pptx"
+      }
+    ]
   },
   {
     "id": "01-canopy-c65d7f88",
@@ -2363,7 +2482,26 @@
     "svg": "assets/posters/background-09-poster-white-fa790648.svg",
     "preview": "previews/posters/background-09-poster-white-fa790648.png",
     "width": 1055,
-    "height": 1491
+    "height": 1491,
+    "pptx": "templates/poster-white.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/poster-white.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/poster-white-a1.pptx"
+      },
+      {
+        "label": "24 \u00d7 36 in",
+        "path": "templates/poster-white-24x36.pptx"
+      },
+      {
+        "label": "36 \u00d7 48 in",
+        "path": "templates/poster-white-36x48.pptx"
+      }
+    ]
   },
   {
     "id": "background-10-image-square-662b95d7",
@@ -2402,7 +2540,26 @@
     "svg": "assets/posters/poster-01-paper-led-85fd9fcd.svg",
     "preview": "previews/posters/poster-01-paper-led-85fd9fcd.png",
     "width": 1055,
-    "height": 1491
+    "height": 1491,
+    "pptx": "templates/paper-led.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/paper-led.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/paper-led-a1.pptx"
+      },
+      {
+        "label": "24 \u00d7 36 in",
+        "path": "templates/paper-led-24x36.pptx"
+      },
+      {
+        "label": "36 \u00d7 48 in",
+        "path": "templates/paper-led-36x48.pptx"
+      }
+    ]
   },
   {
     "id": "poster-02-forest-led-723c41d8",
@@ -2415,7 +2572,26 @@
     "svg": "assets/posters/poster-02-forest-led-723c41d8.svg",
     "preview": "previews/posters/poster-02-forest-led-723c41d8.png",
     "width": 1055,
-    "height": 1491
+    "height": 1491,
+    "pptx": "templates/forest-led.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/forest-led.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/forest-led-a1.pptx"
+      },
+      {
+        "label": "24 \u00d7 36 in",
+        "path": "templates/forest-led-24x36.pptx"
+      },
+      {
+        "label": "36 \u00d7 48 in",
+        "path": "templates/forest-led-36x48.pptx"
+      }
+    ]
   },
   {
     "id": "poster-03-cream-led-242761a5",
@@ -2428,7 +2604,26 @@
     "svg": "assets/posters/poster-03-cream-led-242761a5.svg",
     "preview": "previews/posters/poster-03-cream-led-242761a5.png",
     "width": 1055,
-    "height": 1491
+    "height": 1491,
+    "pptx": "templates/cream-led.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/cream-led.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/cream-led-a1.pptx"
+      },
+      {
+        "label": "24 \u00d7 36 in",
+        "path": "templates/cream-led-24x36.pptx"
+      },
+      {
+        "label": "36 \u00d7 48 in",
+        "path": "templates/cream-led-36x48.pptx"
+      }
+    ]
   },
   {
     "id": "rich-86-d-banner-elastic-6e485430",
@@ -2743,36 +2938,6 @@
     "height": 1024
   },
   {
-    "id": "original-01-title-weave-9fbd75f5",
-    "title": "Title weave \u00b7 original poster",
-    "category": "posters",
-    "categoryLabel": "Posters",
-    "collection": "Original posters",
-    "archived": false,
-    "edition": "original-poster",
-    "svgLabel": "SVG remake",
-    "png": "assets/posters/original-01-title-weave-9fbd75f5.png",
-    "svg": "assets/posters/original-01-title-weave-9fbd75f5.svg",
-    "preview": "previews/posters/original-01-title-weave-9fbd75f5.png",
-    "width": 1055,
-    "height": 1491
-  },
-  {
-    "id": "original-02-side-continuity-a4bf4959",
-    "title": "Side continuity \u00b7 original poster",
-    "category": "posters",
-    "categoryLabel": "Posters",
-    "collection": "Original posters",
-    "archived": false,
-    "edition": "original-poster",
-    "svgLabel": "SVG remake",
-    "png": "assets/posters/original-02-side-continuity-a4bf4959.png",
-    "svg": "assets/posters/original-02-side-continuity-a4bf4959.svg",
-    "preview": "previews/posters/original-02-side-continuity-a4bf4959.png",
-    "width": 1055,
-    "height": 1491
-  },
-  {
     "id": "original-03-footer-crossing-refined-f76a8399",
     "title": "Footer crossing \u00b7 original poster",
     "category": "posters",
@@ -2785,6 +2950,217 @@
     "svg": "assets/posters/original-03-footer-crossing-refined-f76a8399.svg",
     "preview": "previews/posters/original-03-footer-crossing-refined-f76a8399.png",
     "width": 1055,
-    "height": 1491
+    "height": 1491,
+    "pptx": "templates/portrait-footer.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/portrait-footer.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/portrait-footer-a1.pptx"
+      },
+      {
+        "label": "24 \u00d7 36 in",
+        "path": "templates/portrait-footer-24x36.pptx"
+      },
+      {
+        "label": "36 \u00d7 48 in",
+        "path": "templates/portrait-footer-36x48.pptx"
+      }
+    ]
+  },
+  {
+    "id": "quiet-footer",
+    "title": "Quiet footer",
+    "category": "posters",
+    "categoryLabel": "Posters",
+    "collection": "Posters",
+    "archived": false,
+    "svg": "assets/posters/quiet-footer.svg",
+    "png": "assets/posters/quiet-footer.png",
+    "preview": "previews/posters/quiet-footer.png",
+    "width": 1000,
+    "height": 1414,
+    "pptx": "templates/quiet-footer.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/quiet-footer.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/quiet-footer-a1.pptx"
+      },
+      {
+        "label": "24 \u00d7 36 in",
+        "path": "templates/quiet-footer-24x36.pptx"
+      },
+      {
+        "label": "36 \u00d7 48 in",
+        "path": "templates/quiet-footer-36x48.pptx"
+      }
+    ]
+  },
+  {
+    "id": "offset-field",
+    "title": "Offset field",
+    "category": "posters",
+    "categoryLabel": "Posters",
+    "collection": "Posters",
+    "archived": false,
+    "svg": "assets/posters/offset-field.svg",
+    "png": "assets/posters/offset-field.png",
+    "preview": "previews/posters/offset-field.png",
+    "width": 1000,
+    "height": 1414,
+    "pptx": "templates/offset-field.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/offset-field.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/offset-field-a1.pptx"
+      },
+      {
+        "label": "24 \u00d7 36 in",
+        "path": "templates/offset-field-24x36.pptx"
+      },
+      {
+        "label": "36 \u00d7 48 in",
+        "path": "templates/offset-field-36x48.pptx"
+      }
+    ]
+  },
+  {
+    "id": "open-columns",
+    "title": "Open columns",
+    "category": "posters",
+    "categoryLabel": "Posters",
+    "collection": "Posters",
+    "archived": false,
+    "svg": "assets/posters/open-columns.svg",
+    "png": "assets/posters/open-columns.png",
+    "preview": "previews/posters/open-columns.png",
+    "width": 1000,
+    "height": 1414,
+    "pptx": "templates/open-columns.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/open-columns.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/open-columns-a1.pptx"
+      },
+      {
+        "label": "24 \u00d7 36 in",
+        "path": "templates/open-columns-24x36.pptx"
+      },
+      {
+        "label": "36 \u00d7 48 in",
+        "path": "templates/open-columns-36x48.pptx"
+      }
+    ]
+  },
+  {
+    "id": "wide-evidence",
+    "title": "Wide evidence",
+    "category": "posters",
+    "categoryLabel": "Posters",
+    "collection": "Posters",
+    "archived": false,
+    "svg": "assets/posters/wide-evidence.svg",
+    "png": "assets/posters/wide-evidence.png",
+    "preview": "previews/posters/wide-evidence.png",
+    "width": 1500,
+    "height": 1000,
+    "pptx": "templates/wide-evidence.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/wide-evidence.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/wide-evidence-a1.pptx"
+      },
+      {
+        "label": "36 \u00d7 24 in",
+        "path": "templates/wide-evidence-24x36.pptx"
+      },
+      {
+        "label": "48 \u00d7 36 in",
+        "path": "templates/wide-evidence-36x48.pptx"
+      }
+    ]
+  },
+  {
+    "id": "method-field",
+    "title": "Method field",
+    "category": "posters",
+    "categoryLabel": "Posters",
+    "collection": "Posters",
+    "archived": false,
+    "svg": "assets/posters/method-field.svg",
+    "png": "assets/posters/method-field.png",
+    "preview": "previews/posters/method-field.png",
+    "width": 1500,
+    "height": 1000,
+    "pptx": "templates/method-field.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/method-field.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/method-field-a1.pptx"
+      },
+      {
+        "label": "36 \u00d7 24 in",
+        "path": "templates/method-field-24x36.pptx"
+      },
+      {
+        "label": "48 \u00d7 36 in",
+        "path": "templates/method-field-36x48.pptx"
+      }
+    ]
+  },
+  {
+    "id": "conclusion-space",
+    "title": "Conclusion space",
+    "category": "posters",
+    "categoryLabel": "Posters",
+    "collection": "Posters",
+    "archived": false,
+    "svg": "assets/posters/conclusion-space.svg",
+    "png": "assets/posters/conclusion-space.png",
+    "preview": "previews/posters/conclusion-space.png",
+    "width": 1500,
+    "height": 1000,
+    "pptx": "templates/conclusion-space.pptx",
+    "pptxSizes": [
+      {
+        "label": "A0",
+        "path": "templates/conclusion-space.pptx"
+      },
+      {
+        "label": "A1",
+        "path": "templates/conclusion-space-a1.pptx"
+      },
+      {
+        "label": "36 \u00d7 24 in",
+        "path": "templates/conclusion-space-24x36.pptx"
+      },
+      {
+        "label": "48 \u00d7 36 in",
+        "path": "templates/conclusion-space-36x48.pptx"
+      }
+    ]
   }
 ]
