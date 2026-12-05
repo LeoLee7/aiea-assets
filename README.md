@@ -2,7 +2,7 @@
 
 https://leolee7.github.io/aiea-assets/
 
-211 selected assets, organized by use. Download PNG or SVG individually or by category.
+214 selected assets, organized by use. Download PNG or SVG individually or by category.
 
 ## Folders
 
@@ -19,3 +19,5 @@ https://leolee7.github.io/aiea-assets/
 The assets folder contains PNG and SVG files. Previews are in previews, and category archives are in downloads. The catalog is in assets.json.
 
 Some SVGs use traced color paths. Some layouts include editable text and depend on installed fonts. The collection includes AI-assisted illustrations and vector reconstructions. Third-party marks belong to their respective owners.
+
+The three original poster PNGs are included. Their SVG remake downloads are editable reconstructions.

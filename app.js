@@ -1,12 +1,12 @@
 'use strict';
 const assets = window.AIEA_ASSETS;
-const categoryOrder = ['posters', 'characters', 'scenes', 'nature', 'backgrounds', 'frames', 'presentation', 'decorations', 'brand'];
-const labels = {"posters": "Posters", "characters": "Characters", "scenes": "Scenes", "nature": "Plants & animals", "backgrounds": "Backgrounds", "frames": "Frames", "presentation": "Slide elements", "decorations": "Decorations", "brand": "Brand"};
+const categoryOrder = ['characters', 'posters', 'scenes', 'nature', 'backgrounds', 'frames', 'presentation', 'decorations', 'brand'];
+const labels = {"posters": "Posters", "characters": "Characters", "scenes": "Scenes", "nature": "Plants & animals", "backgrounds": "Backgrounds", "frames": "Frames", "presentation": "Slide elements", "decorations": "Decorations", "brand": "Logo"};
 const items = [...assets].sort((a, b) => categoryOrder.indexOf(a.category) - categoryOrder.indexOf(b.category));
 const grid = document.querySelector('#grid');
 const search = document.querySelector('#search');
 const dialog = document.querySelector('#detail');
-let category = 'all';
+let category = 'characters';
 const cards = new Map();
 function downloadLink(label, path) {
   const link = document.createElement('a');
@@ -26,6 +26,7 @@ function openPreview(asset) {
     link.href = asset[format];
     link.download = asset[format].split('/').pop();
   }
+  document.querySelector('#detail-svg').textContent = `Download ${asset.svgLabel || 'SVG'}`;
   dialog.showModal();
 }
 for (const asset of items) {
@@ -52,7 +53,7 @@ for (const asset of items) {
   titleBlock.append(heading, collection);
   const downloads = document.createElement('div');
   downloads.className = 'downloads';
-  downloads.append(downloadLink('PNG', asset.png), downloadLink('SVG', asset.svg));
+  downloads.append(downloadLink('PNG', asset.png), downloadLink(asset.svgLabel || 'SVG', asset.svg));
   info.append(titleBlock, downloads);
   card.append(button, info);
   grid.append(card);
@@ -74,7 +75,7 @@ function render() {
   document.querySelector('#category-download').textContent = category === 'all' ? 'Download all' : `Download ${labels[category].toLowerCase()}`;
   document.querySelectorAll('nav button').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.category === category)));
 }
-for (const value of ['all', ...categoryOrder]) {
+for (const value of [...categoryOrder, 'all']) {
   const button = document.createElement('button');
   button.type = 'button';
   button.dataset.category = value;
@@ -82,11 +83,11 @@ for (const value of ['all', ...categoryOrder]) {
   button.addEventListener('click', () => {
     category = value;
     render();
-    history.replaceState(null, '', value === 'all' ? location.pathname : `#${value}`);
+    history.replaceState(null, '', value === 'characters' ? location.pathname : `#${value}`);
   });
   document.querySelector('#categories').append(button);
 }
-if (categoryOrder.includes(location.hash.slice(1))) category = location.hash.slice(1);
+if ([...categoryOrder, 'all'].includes(location.hash.slice(1))) category = location.hash.slice(1);
 search.addEventListener('input', render);
 document.querySelector('#close').addEventListener('click', () => dialog.close());
 dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
