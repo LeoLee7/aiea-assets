@@ -4,4 +4,4 @@
 
 .template-sizes{display:flex;flex-wrap:wrap;gap:20px;padding:18px 24px;border-top:1px solid #ddd}.template-sizes[hidden]{display:none}
 
-.preview.preview-on-dark{background:#173f30}
+.preview.preview-on-dark,.large-preview.preview-on-dark{background:#173f30}

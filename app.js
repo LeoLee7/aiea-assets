@@ -20,6 +20,7 @@ function openPreview(asset) {
   const image = document.querySelector('#detail-image');
   image.src = asset.png;
   image.alt = asset.title;
+  document.querySelector('.large-preview').classList.toggle('preview-on-dark', asset.previewBackground === 'dark');
   document.querySelector('#detail-meta').textContent = `${asset.width} × ${asset.height} · ${asset.categoryLabel}`;
   for (const format of ['png', 'svg']) {
     const link = document.querySelector(`#detail-${format}`);
