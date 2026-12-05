@@ -3418,5 +3418,51 @@
         "path": "templates/quiet-synthesis-36x48.pptx"
       }
     ]
+  },
+  {
+    "id": "ucsc-official-blue",
+    "title": "UC Santa Cruz \u00b7 Blue",
+    "category": "brand",
+    "categoryLabel": "Logo",
+    "collection": "Logo",
+    "archived": false,
+    "png": "assets/brand/ucsc-official-blue.png",
+    "preview": "previews/brand/ucsc-official-blue.png",
+    "width": 2179,
+    "height": 447,
+    "sourceUrl": "https://communications.ucsc.edu/brand-overview/logos-imagery/",
+    "sourceDownload": "https://communications.ucsc.edu/files/2025/07/Digital-uses.zip",
+    "sourceFile": "Digital uses/Blue/UC Santa Cruz Logo - University Blue.png"
+  },
+  {
+    "id": "ucsc-official-black",
+    "title": "UC Santa Cruz \u00b7 Black",
+    "category": "brand",
+    "categoryLabel": "Logo",
+    "collection": "Logo",
+    "archived": false,
+    "png": "assets/brand/ucsc-official-black.png",
+    "preview": "previews/brand/ucsc-official-black.png",
+    "width": 2179,
+    "height": 447,
+    "sourceUrl": "https://communications.ucsc.edu/brand-overview/logos-imagery/",
+    "sourceDownload": "https://communications.ucsc.edu/files/2025/07/Digital-uses.zip",
+    "sourceFile": "Digital uses/Black:White/UC Santa Cruz Logo - Black.png"
+  },
+  {
+    "id": "ucsc-official-white",
+    "title": "UC Santa Cruz \u00b7 White",
+    "category": "brand",
+    "categoryLabel": "Logo",
+    "collection": "Logo",
+    "archived": false,
+    "png": "assets/brand/ucsc-official-white.png",
+    "preview": "previews/brand/ucsc-official-white.png",
+    "width": 2179,
+    "height": 447,
+    "sourceUrl": "https://communications.ucsc.edu/brand-overview/logos-imagery/",
+    "sourceDownload": "https://communications.ucsc.edu/files/2025/07/Digital-uses.zip",
+    "sourceFile": "Digital uses/Black:White/UC Santa Cruz Logo - White.png",
+    "previewBackground": "dark"
   }
 ]

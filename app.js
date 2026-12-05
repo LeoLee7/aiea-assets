@@ -23,8 +23,8 @@ function openPreview(asset) {
   document.querySelector('#detail-meta').textContent = `${asset.width} × ${asset.height} · ${asset.categoryLabel}`;
   for (const format of ['png', 'svg']) {
     const link = document.querySelector(`#detail-${format}`);
-    link.href = asset[format];
-    link.download = asset[format].split('/').pop();
+    link.hidden = !asset[format];
+    if (asset[format]) { link.href = asset[format]; link.download = asset[format].split('/').pop(); }
   }
   document.querySelector('#detail-svg').textContent = `Download ${asset.svgLabel || 'SVG'}`;
   const pptxLink = document.querySelector('#detail-pptx');
@@ -34,13 +34,16 @@ function openPreview(asset) {
   sizes.replaceChildren();
   for (const size of asset.pptxSizes || []) sizes.append(downloadLink(size.label, size.path));
   sizes.hidden = !asset.pptxSizes;
+  const sourceLink = document.querySelector('#detail-source');
+  sourceLink.hidden = !asset.sourceUrl;
+  if (asset.sourceUrl) sourceLink.href = asset.sourceUrl;
   dialog.showModal();
 }
 for (const asset of items) {
   const card = document.createElement('article');
   card.className = 'asset';
   const button = document.createElement('button');
-  button.className = 'preview';
+  button.className = 'preview' + (asset.previewBackground === 'dark' ? ' preview-on-dark' : '');
   button.setAttribute('aria-label', `Preview ${asset.title}`);
   const image = document.createElement('img');
   image.src = asset.preview;
@@ -60,7 +63,9 @@ for (const asset of items) {
   titleBlock.append(heading, collection);
   const downloads = document.createElement('div');
   downloads.className = 'downloads';
-  downloads.append(downloadLink('PNG', asset.png), downloadLink(asset.svgLabel || 'SVG', asset.svg));
+  downloads.append(downloadLink('PNG', asset.png));
+  if (asset.svg) downloads.append(downloadLink(asset.svgLabel || 'SVG', asset.svg));
+  if (asset.sourceUrl) { const source = document.createElement('a'); source.textContent = 'Source'; source.href = asset.sourceUrl; source.target = '_blank'; source.rel = 'noopener'; downloads.append(source); }
   if (asset.pptx) downloads.append(downloadLink('PPTX', asset.pptx));
   info.append(titleBlock, downloads);
   card.append(button, info);

@@ -3,3 +3,5 @@
 :root{--ink:#202420;--muted:#737773;--line:#e8eae7;--preview:#f7f8f6}.masthead{padding-top:23px;padding-bottom:23px}.wordmark{font-family:inherit;font-size:19px;font-weight:500;letter-spacing:0}.controls{padding-top:28px}.preview:hover img{transform:none}.preview img{transition:none}nav button[aria-pressed=true]{background:#f3f4f1;border-color:#d6dbd3}.intro{display:none}
 
 .template-sizes{display:flex;flex-wrap:wrap;gap:20px;padding:18px 24px;border-top:1px solid #ddd}.template-sizes[hidden]{display:none}
+
+.preview.preview-on-dark{background:#173f30}
