@@ -1,21 +1,21 @@
-# AIEA asset library
+# AIEA assets
 
-Browse PNG previews and download individual PNG or SVG files on the project website.
+https://leolee7.github.io/aiea-assets/
+
+211 selected assets, organized by use. Download PNG or SVG individually or by category.
 
 ## Folders
 
-- assets/characters contains slug poses, animals, trees, and robots.
-- assets/scenes contains interactions, occasions, and robot learning scenes.
-- assets/backgrounds contains editorial and woodland backgrounds.
-- assets/frames contains avatar and content frames.
-- assets/presentation contains slide elements, layouts, and shape components.
-- assets/decorations contains foliage, accents, and lettering.
-- assets/brand contains the reference identity.
-- assets/archive preserves earlier explorations.
-- downloads contains category archives and the full collection.
+- posters
+- characters
+- scenes
+- nature
+- backgrounds
+- frames
+- presentation
+- decorations
+- brand
 
-SVG editability varies. Traced illustrations use color paths. Some layouts include live text and may depend on installed fonts.
+The assets folder contains PNG and SVG files. Previews are in previews, and category archives are in downloads. The catalog is in assets.json.
 
-The collection includes AI-assisted illustrations and vector reconstructions. Third-party marks, including SANTA CRUZ, belong to their respective owners. No blanket license or affiliation is asserted for those marks. Contact the laboratory for reuse permissions.
-
-The site is static and can be published through GitHub Pages from the main branch root.
+Some SVGs use traced color paths. Some layouts include editable text and depend on installed fonts. The collection includes AI-assisted illustrations and vector reconstructions. Third-party marks belong to their respective owners.

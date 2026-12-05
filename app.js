@@ -1,7 +1,7 @@
 'use strict';
 const assets = window.AIEA_ASSETS;
-const categoryOrder = ['scenes', 'characters', 'backgrounds', 'frames', 'presentation', 'decorations', 'brand', 'archive'];
-const labels = {scenes: 'Scenes', characters: 'Characters', backgrounds: 'Backgrounds', frames: 'Frames', presentation: 'Presentation', decorations: 'Decorations', brand: 'Brand', archive: 'Archive'};
+const categoryOrder = ['posters', 'characters', 'scenes', 'nature', 'backgrounds', 'frames', 'presentation', 'decorations', 'brand'];
+const labels = {"posters": "Posters", "characters": "Characters", "scenes": "Scenes", "nature": "Plants & animals", "backgrounds": "Backgrounds", "frames": "Frames", "presentation": "Slide elements", "decorations": "Decorations", "brand": "Brand"};
 const items = [...assets].sort((a, b) => categoryOrder.indexOf(a.category) - categoryOrder.indexOf(b.category));
 const grid = document.querySelector('#grid');
 const search = document.querySelector('#search');
@@ -52,7 +52,7 @@ for (const asset of items) {
   titleBlock.append(heading, collection);
   const downloads = document.createElement('div');
   downloads.className = 'downloads';
-  downloads.append(downloadLink('PNG ↓', asset.png), downloadLink('SVG ↓', asset.svg));
+  downloads.append(downloadLink('PNG', asset.png), downloadLink('SVG', asset.svg));
   info.append(titleBlock, downloads);
   card.append(button, info);
   grid.append(card);
@@ -63,7 +63,7 @@ function render() {
   let count = 0;
   for (const asset of items) {
     const matchCategory = category === 'all' || asset.category === category;
-    const searchable = `${asset.title} ${asset.id} ${asset.categoryLabel} ${asset.collection}`.toLocaleLowerCase();
+    const searchable = `${asset.title} ${asset.originalTitle || ""} ${asset.id} ${asset.categoryLabel} ${asset.collection}`.toLocaleLowerCase();
     const visible = matchCategory && searchable.includes(query);
     cards.get(asset.id).hidden = !visible;
     count += Number(visible);
@@ -71,7 +71,7 @@ function render() {
   document.querySelector('#results').textContent = `${count} ${count === 1 ? 'asset' : 'assets'}`;
   document.querySelector('#empty').hidden = count > 0;
   document.querySelector('#category-download').href = `downloads/${category === 'all' ? 'all-assets' : category}.zip`;
-  document.querySelector('#category-download').textContent = category === 'all' ? 'Download all ↓' : `Download ${labels[category].toLowerCase()} ↓`;
+  document.querySelector('#category-download').textContent = category === 'all' ? 'Download all' : `Download ${labels[category].toLowerCase()}`;
   document.querySelectorAll('nav button').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.category === category)));
 }
 for (const value of ['all', ...categoryOrder]) {
