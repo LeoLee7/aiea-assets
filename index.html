@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Browse and download AIEA illustrations, scenes, and graphic elements as PNG and SVG.">
+<title>AIEA · Assets</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="catalog.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <a class="wordmark" href="./">AIEA <span>Assets</span></a>
+  <div class="header-actions"><a href="downloads/all-assets.zip" download>Download all <span aria-hidden="true">↓</span></a><a href="https://github.com/LeoLee7/aiea-assets">GitHub</a></div>
+</header>
+<main>
+  <div class="intro"><h1>Illustrations for a living lab.</h1><p>Choose a scene, a character, or a little room to grow.</p></div>
+  <section class="controls" aria-label="Find assets">
+    <label class="search"><span class="sr-only">Search assets</span><input id="search" type="search" placeholder="Search assets…" autocomplete="off"></label>
+    <nav id="categories" aria-label="Categories"></nav>
+    <div class="results-row"><p id="results" role="status"></p><div class="view-actions"><button id="background" type="button" aria-pressed="false">Dark preview</button><a id="category-download" href="downloads/all-assets.zip" download>Download selection ↓</a></div></div>
+  </section>
+  <section id="grid" class="grid" aria-label="Asset previews"></section>
+  <p id="empty" hidden>No matching assets. Try another search or category.</p>
+</main>
+<footer><span>AIEA asset library</span><span>PNG previews · PNG &amp; SVG downloads</span></footer>
+<dialog id="detail" aria-labelledby="detail-title">
+  <div class="dialog-toolbar"><h2 id="detail-title"></h2><button id="close" type="button" aria-label="Close preview">Close ×</button></div>
+  <div class="large-preview"><img id="detail-image" alt=""></div>
+  <div class="dialog-bottom"><span id="detail-meta"></span><div><a id="detail-png" download>Download PNG ↓</a><a id="detail-svg" download>Download SVG ↓</a></div></div>
+</dialog>
+</body>
+</html>
