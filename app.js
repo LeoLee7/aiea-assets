@@ -1,7 +1,7 @@
 'use strict';
 const assets = window.AIEA_ASSETS;
-const categoryOrder = ['characters', 'posters', 'scenes', 'nature', 'backgrounds', 'frames', 'presentation', 'decorations', 'brand'];
-const labels = {"posters": "Posters", "characters": "Characters", "scenes": "Scenes", "nature": "Plants & animals", "backgrounds": "Backgrounds", "frames": "Frames", "presentation": "Slide elements", "decorations": "Decorations", "brand": "Logo"};
+const categoryOrder = ['characters', 'posters', 'scenes', 'holidays', 'nature', 'backgrounds', 'frames', 'presentation', 'decorations', 'brand'];
+const labels = {"posters": "Posters", "characters": "Characters", "scenes": "Scenes", "nature": "Plants & animals", "backgrounds": "Backgrounds", "frames": "Frames", "presentation": "Slide elements", "decorations": "Decorations", "holidays": "Holidays", "brand": "Logo"};
 const items = [...assets].sort((a, b) => categoryOrder.indexOf(a.category) - categoryOrder.indexOf(b.category));
 const grid = document.querySelector('#grid');
 const search = document.querySelector('#search');
